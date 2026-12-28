@@ -1,7 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "../components/loader/loader.css";
 @plugin "@toolwind/corner-shape";
 
 @custom-variant dark (&:is(.dark *));
