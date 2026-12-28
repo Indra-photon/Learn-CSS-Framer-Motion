@@ -3,8 +3,7 @@ import { HomeIndex } from "@/components/home/home-index";
 
 /* ─────────────────────────────────────────────────────────
  * HOME · everything in this app, by category: the tips first, then
- * WebGL and prototypes. ?c=<id> opens a category; plain / is the
- * tips.
+ * WebGL. ?c=<id> opens a category; plain / is the tips.
  * ───────────────────────────────────────────────────────── */
 
 export default async function Home({ searchParams }: { searchParams: Promise<{ c?: string }> }) {

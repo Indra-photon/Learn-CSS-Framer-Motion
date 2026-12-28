@@ -55,27 +55,4 @@ export const CATEGORIES: Category[] = [
       },
     ],
   },
-  {
-    id: "prototypes",
-    label: "Prototypes",
-    heading: "Prototypes",
-    about: "Type and layout experiments along curves.",
-    entries: [
-      {
-        href: "/prototypes/curve-type",
-        title: "Curve type",
-        about: "Six ways a line of glyphs can move: compose, gravity, pluck, signal, unfurl and wake.",
-      },
-      {
-        href: "/prototypes/curve-paragraph",
-        title: "Curve paragraph",
-        about: "Ten paragraph effects, from breathe and ink to scramble and vortex.",
-      },
-      {
-        href: "/prototypes/curve-sections",
-        title: "Curve sections",
-        about: "Four section transitions: flip, orbit, river and terrain.",
-      },
-    ],
-  },
 ];
