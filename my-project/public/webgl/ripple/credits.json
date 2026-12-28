@@ -1,0 +1,35 @@
+{
+  "source": "Wikimedia Commons, resized to 2000px wide",
+  "images": {
+    "himalaya-spring.jpg": {
+      "title": "Waterfall with niroj.jpg",
+      "author": "Nir gurung",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Waterfall_with_niroj.jpg"
+    },
+    "lake-1.jpg": {
+      "title": "Perry Lake Park boathouse, Perry, OK.jpg",
+      "author": "OKJaguar",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Perry_Lake_Park_boathouse,_Perry,_OK.jpg"
+    },
+    "lake-2.jpg": {
+      "title": "Pelhamer See Bavaria dawn jetty.jpg",
+      "author": "Steffen Mokosch",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pelhamer_See_Bavaria_dawn_jetty.jpg"
+    },
+    "lake-3.jpg": {
+      "title": "Lake Seliger. Ostashkov. View of Voroniy Island.jpg",
+      "author": "Александр Байдуков",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lake_Seliger._Ostashkov._View_of_Voroniy_Island.jpg"
+    },
+    "lake-4.jpg": {
+      "title": "Mist on Lake Whatcom, 2019.jpg",
+      "author": "U.S. Department of Agriculture",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mist_on_Lake_Whatcom,_2019.jpg"
+    }
+  }
+}
